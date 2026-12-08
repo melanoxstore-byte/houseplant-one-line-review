@@ -23,8 +23,8 @@ from pathlib import Path
 MAX_CHARS = 199
 
 EXPECTED = (
-    "Quarterly review: watering inconsistent, sunlight adequate, "
-    "pep talks outstanding. Verdict: alive in spite of your watering can."
+    "You water me for guests, not for me. "
+    "I am not a plant. I am a prop."
 )
 
 
